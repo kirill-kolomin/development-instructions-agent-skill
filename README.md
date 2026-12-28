@@ -17,7 +17,7 @@ Adds a bit more to resilience in the process of development with ai agentic codi
 
 Identify the partner for this task in each session. For example, “Your partner on this fix is Claude, orchestrator ID `agent-42`. Codex will implement the approved plan.” You can also use a CLI session ID.
 
-Both agents independently complete recon, planning and review. At the end of each stage they wait until both are ready, then discuss their findings. Only the agent you choose writes code.
+Both agents independently complete recon, planning and review. At the end of each stage they wait until both are ready, then discuss their findings. Together they can decide to repeat the full development cycle or just the steps that need another pass. Only the agent you choose writes code.
 
 You can discuss different topics in either chat. The partners share important task updates as they arrive. When you ask an agent to sync, [partner mode](skills/development-instructions/PARTNER_MODE.md) requires it to read the other chat directly and exchange any updates either side missed. This requires chat access through your orchestrator or CLI.
 

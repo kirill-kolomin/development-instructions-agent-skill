@@ -36,4 +36,12 @@ Run the following steps separately for each requested stage, even when the user 
 
 Only the user chooses which partner writes code. If implementation is requested and the user has not already selected one, ask who should implement and wait for the answer before any edits. Plan approval alone does not select an implementer.
 
-Only the selected partner follows [PROCEED_TO_IMPLEMENTATION.md](PROCEED_TO_IMPLEMENTATION.md) to implement the approved plan, including test changes and subsequent fixes. The other partner stays read-only. During review both stay read-only through the discussion. For a new review after fixes, both review the updated diff independently and signal readiness again.
+Only the selected partner follows [PROCEED_TO_IMPLEMENTATION.md](PROCEED_TO_IMPLEMENTATION.md) to implement the approved plan, including test changes and subsequent fixes. The other partner stays read-only. During review both stay read-only through the discussion.
+
+## Repeating work after discussion
+
+After any joint discussion, the partners may agree to repeat the full development cycle or any individual steps within the user's requested scope. Agree on what needs another pass and why. Keep results that still hold and revisit any later steps that depend on changed results.
+
+For example, if review uncovers a missed case covered by the approved plan, the implementer can fix it and both partners can review the updated diff. If the discussion overturns the root cause, the partners can restart from recon and revise the plan before coding.
+
+Each repeated recon, planning or review starts a new round with independent work, fresh readiness signals from both partners and a new discussion. Keep the user's choice of implementer unless the user changes it. Implement only an approved plan. Continue while a concrete issue warrants another pass, then report the outcome and any remaining disagreements.
