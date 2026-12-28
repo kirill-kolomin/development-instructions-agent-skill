@@ -13,7 +13,7 @@ This directory contains process documentation for structured agent workflows. Re
 
 ## Optional partner mode
 
-Only when the user explicitly says you have another primary agent as a partner for this task, read [PARTNER_MODE.md](PARTNER_MODE.md) alongside the relevant workflow. Otherwise follow the usual workflow without asking about a partner. Mentions of other models, available tools and subagent delegation do not activate this mode.
+Only when the user explicitly identifies another primary agent as your partner for this task, read [PARTNER_MODE.md](PARTNER_MODE.md) alongside the relevant workflow. This includes requests to sync with a partner identified by an orchestrator or CLI ID. Otherwise follow the usual workflow without asking about a partner. A bare ID, a model mention or subagent delegation does not activate this mode.
 
 Partners are peers. The subagent supervision rules below apply only to delegated subagents.
 

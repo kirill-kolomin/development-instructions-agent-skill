@@ -1,6 +1,20 @@
 # Working with another primary agent
 
-Use the existing communication channel for the pair. If the sessions cannot communicate directly, ask the user to relay readiness signals and, once both are ready, the discussion. Never assume the other agent's response or silently continue alone.
+When the user supplies a partner ID, use it to locate the correct agent or session in the orchestrator or CLI. If the destination is ambiguous, ask for the missing detail before accessing a chat. Use the pair's existing channel for messages. If necessary, the user can relay readiness signals and discussion messages.
+
+## Keep task context in sync
+
+The user may talk to either partner or to both at once about different topics. Share important changes as they arrive, including scope, constraints, decisions, corrections, blockers and who will implement. Check for updates before changing stages or acting on a decision. Keep unrelated topics out of the exchange.
+
+During independent work, sync task inputs immediately. Keep the current stage's findings private until both partners are ready. If reading the chat would reveal those findings, filter for user messages and coordination updates or defer the unfiltered read until both are ready. A sync never counts as a readiness signal.
+
+When the user asks you to sync with your partner, perform a two-way exchange.
+
+1. **Read the partner's chat directly.** Use the orchestrator or CLI to read the actual conversation with the user since the last confirmed sync for this task. On the first sync, read enough earlier context to understand the current decisions. A diff, work report or forwarded summary cannot replace reading the chat.
+2. **Compare both conversations by topic.** Incorporate new information from the partner's chat and send only useful updates the partner still lacks. Distinguish user decisions from agent proposals. Apply clear corrections and ask the user about conflicting instructions that affect the next action.
+3. **Confirm both sides are current.** Acknowledge what you received and ask the partner to do the same, returning any updates you missed. If you have nothing new to send, say so. Check for messages that arrived during the exchange and share any remaining updates before marking the sync complete. Remember the last confirmed point in each chat for this task.
+
+If you cannot read the chat directly or complete the exchange, tell the user what is missing and request the necessary ID, access or channel. Keep the sync pending and pause work that depends on it.
 
 ## Recon, planning and review
 
