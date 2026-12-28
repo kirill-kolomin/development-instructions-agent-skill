@@ -13,6 +13,12 @@ Adds a bit more to resilience in the process of development with ai agentic codi
 | Reviewing code after implementation | `REVIEW_IMPLEMENTATION.md` |
 | Designing or adding tests | `TEST_DESIGN.md` |
 
+## Optional partner mode
+
+Tell both agents they are partners for the task. For example, “Claude and Codex, you’re partners on this fix. Codex will implement the approved plan.”
+
+Both agents independently complete recon, planning and review. At the end of each stage they wait until both are ready, then discuss their findings. Only the agent you choose writes code. [Partner mode](skills/development-instructions/PARTNER_MODE.md) uses an existing communication channel or messages you relay between sessions.
+
 ## Install
 
 Using the [skills CLI](https://skills.sh):

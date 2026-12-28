@@ -11,6 +11,12 @@ Structured development-process instructions for AI coding agents to follow, help
 
 This directory contains process documentation for structured agent workflows. Read the appropriate document **before** starting any development task.
 
+## Optional partner mode
+
+Only when the user explicitly says you have another primary agent as a partner for this task, read [PARTNER_MODE.md](PARTNER_MODE.md) alongside the relevant workflow. Otherwise follow the usual workflow without asking about a partner. Mentions of other models, available tools and subagent delegation do not activate this mode.
+
+Partners are peers. The subagent supervision rules below apply only to delegated subagents.
+
 ## Workflow Map
 
 | Task type | Read this first |
